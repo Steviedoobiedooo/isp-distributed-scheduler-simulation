@@ -1,0 +1,42 @@
+[
+  {
+    "Scenario": "Centralized FIFO",
+    "Completed Jobs": 300,
+    "Average Waiting Time": 196.67,
+    "Average Completion Time": 205.5,
+    "Throughput": 0.557,
+    "Technician Utilization (%)": 98.37,
+    "Reassignments": 0,
+    "Runtime Steps": 539
+  },
+  {
+    "Scenario": "Distributed Round Robin",
+    "Completed Jobs": 300,
+    "Average Waiting Time": 24.96,
+    "Average Completion Time": 33.79,
+    "Throughput": 1.613,
+    "Technician Utilization (%)": 95.02,
+    "Reassignments": 0,
+    "Runtime Steps": 186
+  },
+  {
+    "Scenario": "Distributed Adaptive",
+    "Completed Jobs": 300,
+    "Average Waiting Time": 24.59,
+    "Average Completion Time": 33.42,
+    "Throughput": 1.579,
+    "Technician Utilization (%)": 93.02,
+    "Reassignments": 0,
+    "Runtime Steps": 190
+  },
+  {
+    "Scenario": "Adaptive with Failure",
+    "Completed Jobs": 300,
+    "Average Waiting Time": 30.06,
+    "Average Completion Time": 39.08,
+    "Throughput": 1.515,
+    "Technician Utilization (%)": 90.54,
+    "Reassignments": 4,
+    "Runtime Steps": 198
+  }
+]
